@@ -22,10 +22,64 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+```
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Canvas </title>
 
+    <style>
+        canvas {
+            border: 1px solid black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <canvas id="myCanvas" width="300" height="350"></canvas>
+
+    <script>
+
+        let canvas = document.getElementById("myCanvas");
+        let ctx = canvas.getContext("2d");
+
+        ctx.beginPath();
+        ctx.arc(150, 150, 100, 0, 2 * Math.PI);
+        ctx.fillStyle = "yellow";
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.arc(115, 115, 10, 0, 2 * Math.PI);
+        ctx.fillStyle = "black";
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.arc(185, 115, 10, 0, 2 * Math.PI);
+        ctx.fillStyle = "black";
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.arc(150, 150, 50, 0, Math.PI);
+        ctx.strokeStyle = "black";
+        ctx.lineWidth = 5;
+        ctx.stroke();
+
+        ctx.font = "15px Arial";
+        ctx.fillStyle = "black";
+        ctx.textAlign = "center";
+        ctx.fillText("Kiran 26014662", 150, 330);
+
+    </script>
+
+</body>
+</html>
+```
 
 
 ## OUTPUT
+<img width="700" height="500" alt="ex7o" src="https://github.com/user-attachments/assets/a3b5bff7-25e0-43d9-b580-5424ae001887" />
 
 
 
